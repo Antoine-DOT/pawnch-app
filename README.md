@@ -59,14 +59,14 @@ candidates go through TestFlight on a real iPhone before each App Store
 submission.
 
 As with [Malun](https://github.com/Antoine-DOT/malun), most of the code is
-written with AI coding agents (Claude Code and Codex). I own the product, the
+written with AI coding agents (today Claude Code). I own the product, the
 content, the design and the reviews.
 
 ## Status
 
-Version 1.0 has been live on the
+Live on the
 [Taiwan App Store](https://apps.apple.com/tw/app/id6836873362) since
-3 December 2026.
+3 December 2026. Current version: 1.0.3.
 
 ---
 
