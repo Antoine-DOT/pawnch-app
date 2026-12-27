@@ -66,7 +66,7 @@ content, the design and the reviews.
 
 Live on the
 [Taiwan App Store](https://apps.apple.com/tw/app/id6836873362) since
-3 December 2026. Current version: 1.0.7.
+3 December 2026. Current version: 1.1.0.
 
 ---
 
